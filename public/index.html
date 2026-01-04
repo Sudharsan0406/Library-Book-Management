@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Library Book Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Library Book Management System</h1>
+
+    <div class="section">
+      <h2>Seed Database</h2>
+      <button id="seedBtn">Seed Database</button>
+    </div>
+
+    <div class="section">
+      <h2>All Books</h2>
+      <button id="loadBooksBtn">Load All Books</button>
+      <div id="booksList"></div>
+    </div>
+
+    <div class="section">
+      <h2>Filter Books</h2>
+      <div class="filter-group">
+        <label for="categoryFilter">Category:</label>
+        <select id="categoryFilter">
+          <option value="">All</option>
+          <option value="Fiction">Fiction</option>
+          <option value="Fantasy">Fantasy</option>
+          <option value="Romance">Romance</option>
+          <option value="Dystopian">Dystopian</option>
+          <option value="Non-Fiction">Non-Fiction</option>
+        </select>
+        <button id="filterCategoryBtn">Filter by Category</button>
+      </div>
+      <div class="filter-group">
+        <label for="yearFilter">After Year:</label>
+        <input type="number" id="yearFilter" placeholder="e.g., 2015">
+        <button id="filterYearBtn">Filter by Year</button>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Add New Book</h2>
+      <form id="addBookForm">
+        <input type="text" id="title" placeholder="Title" required>
+        <input type="text" id="author" placeholder="Author" required>
+        <input type="text" id="category" placeholder="Category" required>
+        <input type="number" id="publishedYear" placeholder="Published Year" required>
+        <input type="number" id="availableCopies" placeholder="Available Copies" required>
+        <button type="submit">Add Book</button>
+      </form>
+    </div>
+
+    <div class="section">
+      <h2>Update Book</h2>
+      <input type="text" id="updateBookId" placeholder="Book ID" required>
+      <div class="update-group">
+        <button id="increaseCopiesBtn">Increase Copies</button>
+        <button id="decreaseCopiesBtn">Decrease Copies</button>
+      </div>
+      <div class="update-group">
+        <input type="text" id="newCategory" placeholder="New Category">
+        <button id="updateCategoryBtn">Update Category</button>
+      </div>
+      <button id="deleteBookBtn">Delete Book</button>
+    </div>
+
+    <div id="message"></div>
+
+    <div class="section">
+      <a href="admin.html">Go to Admin Panel</a>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

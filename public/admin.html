@@ -1,0 +1,65 @@
+y<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Library Admin Panel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Library Database Management System</h1>
+
+    <div class="section">
+      <h2>Database Statistics</h2>
+      <button id="statsBtn">Load Statistics</button>
+      <div id="stats"></div>
+    </div>
+
+    <div class="section">
+      <h2>Database Operations</h2>
+      <button id="backupBtn">Backup Database</button>
+      <button id="clearBtn">Clear All Books</button>
+      <div id="dbMessage"></div>
+    </div>
+
+    <div class="section">
+      <h2>Advanced Queries</h2>
+      <div class="query-group">
+        <label for="queryType">Query Type:</label>
+        <select id="queryType">
+          <option value="lowStock">Low Stock Books (< 3 copies)</option>
+          <option value="oldBooks">Books Before 1950</option>
+          <option value="popularCategories">Books by Category Count</option>
+        </select>
+        <button id="runQueryBtn">Run Query</button>
+      </div>
+      <div id="queryResults"></div>
+    </div>
+
+    <div class="section">
+      <h2>Bulk Operations</h2>
+      <button id="bulkIncreaseBtn">Increase All Fiction Copies by 1</button>
+      <button id="bulkCategoryBtn">Change All 'Dystopian' to 'Science Fiction'</button>
+      <div id="bulkMessage"></div>
+    </div>
+
+    <div class="section">
+      <h2>Add Example Data</h2>
+      <button id="addExampleBtn">Add Example Books</button>
+      <div id="exampleMessage"></div>
+      <p>Example books that will be added:</p>
+      <ul>
+        <li>The Lord of the Rings - J.R.R. Tolkien (Fantasy, 1954, 5 copies)</li>
+        <li>To Kill a Mockingbird - Harper Lee (Fiction, 1960, 4 copies)</li>
+        <li>1984 - George Orwell (Dystopian, 1949, 3 copies)</li>
+        <li>The Catcher in the Rye - J.D. Salinger (Fiction, 1951, 2 copies)</li>
+      </ul>
+    </div>
+
+    <a href="index.html">Back to Main Library</a>
+  </div>
+
+  <script src="admin.js"></script>
+</body>
+</html>
